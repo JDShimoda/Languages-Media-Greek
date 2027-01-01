@@ -1,0 +1,55 @@
+name: Import verified Greek media
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-media.yml']
+permissions:
+  contents: write
+concurrency:
+  group: languages-greek-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify and install course files
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 'https://github.com/JDShimoda/Languages-Media-Greek/releases/download/media-v1/01_Languages-Media-Greek_il-ponte-delle-due-rive.zip' -o "$RUNNER_TEMP/media.zip"
+          echo "1c8438779ec157a2660714e9c785a75dc8591dffbbb437abcbe9902f4d283869  $RUNNER_TEMP/media.zip" | sha256sum --check
+          python - <<'PY'
+          import os, zipfile, json, hashlib, pathlib, stat
+          from pathlib import Path, PurePosixPath
+          scope='v1/il-ponte-delle-due-rive/'
+          with zipfile.ZipFile(Path(os.environ['RUNNER_TEMP'])/'media.zip') as z:
+              m=json.loads(z.read('PACCHETTO.json'))
+              assert m['repository']=='Languages-Media-Greek' and m['module_count']==51
+              payload=m['payload']
+              assert set(z.namelist()) == set(payload)|{'PACCHETTO.json'}
+              for name,v in payload.items():
+                  p=PurePosixPath(name)
+                  assert name.startswith(scope) and '..' not in p.parts and p.as_posix()==name
+                  i=z.getinfo(name)
+                  assert not stat.S_ISLNK(i.external_attr>>16) and i.file_size<100*1024*1024
+                  data=z.read(name)
+                  assert len(data)==v['bytes'] and hashlib.sha256(data).hexdigest()==v['sha256']
+                  target=Path(name)
+                  assert not any(a.is_symlink() for a in (target,*target.parents))
+                  if target.exists(): assert target.is_file() and target.read_bytes()==data
+                  else:
+                      target.parent.mkdir(parents=True,exist_ok=True)
+                      target.write_bytes(data)
+          Path('.nojekyll').touch(exist_ok=True)
+          PY
+          git add -- .nojekyll v1/il-ponte-delle-due-rive
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified Il Ponte delle Due Rive media'
+          git push origin HEAD:main
