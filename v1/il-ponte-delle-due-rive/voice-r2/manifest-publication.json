@@ -1,0 +1,257 @@
+{
+  "course": "greek/il-ponte-delle-due-rive",
+  "files": {
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-01/audio/storia.mp3": {
+      "bytes": 1574705,
+      "sha256": "7b4958d07bfa2964b7e006012ac8f52d9a943502dfc8b4db7ec75d4d7c27ef10",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-01/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-02/audio/storia.mp3": {
+      "bytes": 1580452,
+      "sha256": "00e2a816b10d567c96f9f809b41ee00f371b5e69badec77b6e67ab5c8e83f4de",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-02/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-03/audio/storia.mp3": {
+      "bytes": 1542313,
+      "sha256": "3e90a7e70e7c4bdce999aeeee892ea096d9f3ae67809c898f1e35956edd5914c",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-03/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-04/audio/storia.mp3": {
+      "bytes": 1383750,
+      "sha256": "e4040d481a26a8d060e74a49394e07f7291d26969775575cf5b0bc0c37f2cf4d",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-04/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-05/audio/storia.mp3": {
+      "bytes": 1359979,
+      "sha256": "9f596bd15a50906a034dc8712ac4e6008138e2d768106d9d57e6cbe30c316650",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-05/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-06/audio/storia.mp3": {
+      "bytes": 1422411,
+      "sha256": "c9133933968acc9d45aac9606c709a08a79c9e0fd0586ea7c7f803b617ba300e",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-06/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-07/audio/storia.mp3": {
+      "bytes": 1479358,
+      "sha256": "b0f8b1e1eddc6f73e6be9898027f7c160454cd23f82ab634c1e40e19073a7fd1",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-07/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-08/audio/storia.mp3": {
+      "bytes": 1383489,
+      "sha256": "18271b6279e2b7c9b09f918f20b4e6c0c252b2fbe5290a2c2a67391c39a39370",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-08/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-09/audio/storia.mp3": {
+      "bytes": 1484844,
+      "sha256": "7fb0665a054f11408f55b9d6c7c1348c10e870a2576489aa9bdbfbb52463b42d",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-09/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-10/audio/storia.mp3": {
+      "bytes": 1512273,
+      "sha256": "501e61c875657e03791d3f7d159033caa3080dbd95c26ddf79c6e9bc1c071d0b",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-10/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-11/audio/storia.mp3": {
+      "bytes": 1429726,
+      "sha256": "78887fb812efc548bddf32fe86ec4382940ecd07cefb18b4cf356176cd3c8672",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-11/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-12/audio/storia.mp3": {
+      "bytes": 1530036,
+      "sha256": "5dca5c6c7db18a96e5db455e54657f85d0a4898a0e015f44fc2aa5a04037607f",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-12/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-13/audio/storia.mp3": {
+      "bytes": 1435734,
+      "sha256": "3853fb2dd2347897846d5ebd7001189ded229ce75a2ca7746ad97dafb70a6a4a",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-13/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-14/audio/storia.mp3": {
+      "bytes": 1465513,
+      "sha256": "d6c8a3daed73e2668b922dccf388bd00ae30d9cb774a391afd42ea7b444dd094",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-14/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-15/audio/storia.mp3": {
+      "bytes": 1425807,
+      "sha256": "37c06eacf2a9b0a5e148802aafa7643f441608ffbeaac3ed7a05f35c0feab6af",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-15/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-16/audio/storia.mp3": {
+      "bytes": 1463424,
+      "sha256": "74264a67a27bdafad9bc9e0a180dea3dbd9ea69154f598bd118ef349c69358a3",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-16/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-17/audio/storia.mp3": {
+      "bytes": 1456109,
+      "sha256": "801d1f1c1ba35c3524d7da81429b46897d01d7c1e1365ac2d2a9266871dbe3c9",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-17/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-18/audio/storia.mp3": {
+      "bytes": 1442264,
+      "sha256": "8b6ae05b2141ea5c027335858d14349e95f2f2c8e685b2e2f6dabe2ddb9ad63c",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-18/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-19/audio/storia.mp3": {
+      "bytes": 1426330,
+      "sha256": "5d061c37c03729f58dffbe6f2fd4fd7873fb70ee7ae2f7f5a142a34a25a4d260",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-19/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-20/audio/storia.mp3": {
+      "bytes": 1598477,
+      "sha256": "dd9c1726e4d1405ac6281f6aad47bce48df8fff5965067609ea0631a25b2ac86",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-20/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-21/audio/storia.mp3": {
+      "bytes": 1363375,
+      "sha256": "8439093508dd9a1db78bd9d752350ac4d16aedfa96f2d458d8ee30b8ecb3e941",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-21/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-22/audio/storia.mp3": {
+      "bytes": 1392632,
+      "sha256": "0fe34ed00b2d6e84ec1e1bbee95407f0e1a24bb9e45bcf397bb2bfa0a7cb7e69",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-22/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-23/audio/storia.mp3": {
+      "bytes": 1368599,
+      "sha256": "6f11949d2500f99c0ede3c93fff684cfed40308b8efbbe483241c97592403100",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-23/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-24/audio/storia.mp3": {
+      "bytes": 1368860,
+      "sha256": "f7488c0295e2722621212b37bbab109b979307784ae98273a8aea073277b2e1a",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-24/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-25/audio/storia.mp3": {
+      "bytes": 1328893,
+      "sha256": "fa23e0fcee498d1f32125ba719a79ad6bffc427e5b5c982c4d47e5b695ec312b",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-25/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-26/audio/storia.mp3": {
+      "bytes": 1456632,
+      "sha256": "2ddab5e636ebcf91a8543a4e43f8d99242552fa2d512384fee7af1773d990fae",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-26/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-27/audio/storia.mp3": {
+      "bytes": 1312436,
+      "sha256": "47d867aa48e4ce6a2832caa11727172bb9c9f2a393fa39c4e60433f77ecaf41e",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-27/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-28/audio/storia.mp3": {
+      "bytes": 1123309,
+      "sha256": "9ea6bd63e7003931f8fabc76c3056b3e1c84273fa56041a9fc3f110f1ccd3e12",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-28/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-29/audio/storia.mp3": {
+      "bytes": 1172942,
+      "sha256": "3331be6287d3d9d01a723e87d39f1621d63890363c6ca8df3239f53bc8de3176",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-29/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-30/audio/storia.mp3": {
+      "bytes": 1211603,
+      "sha256": "d9b74ee62174e055f2378ecbc427bd1f8ab186a1c83e903cd103c2e08649209b",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-30/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-31/audio/storia.mp3": {
+      "bytes": 1173464,
+      "sha256": "7b7beabaef9999c4fa7058a0f7bc42cfb1051916f1c856501da37de781e942d5",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-31/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-32/audio/storia.mp3": {
+      "bytes": 1147081,
+      "sha256": "31762c2951ec4646dce01687f4ffac94c17774257b9c64ee574862fc53d1e013",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-32/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-33/audio/storia.mp3": {
+      "bytes": 1112077,
+      "sha256": "381b3b46977909c3a218d71b3cc63192f24bf6fa44d40328fe0968e7234f2668",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-33/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-34/audio/storia.mp3": {
+      "bytes": 1141595,
+      "sha256": "b7186f79f0ac8e1579a32c3e9f4091d9b6c28ed98586a26a12c672a37c4164c2",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-34/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-35/audio/storia.mp3": {
+      "bytes": 1186787,
+      "sha256": "cab474c7619960fcc5c79254af1111b04542d3428f2c65f5db6d25d40973f116",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-35/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-36/audio/storia.mp3": {
+      "bytes": 1180256,
+      "sha256": "be132802f2494d3711f246aefb233dfe45aee9963ec70b0d94fb3891cc1368eb",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-36/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-37/audio/storia.mp3": {
+      "bytes": 1192273,
+      "sha256": "ad8f52a5ea2134de03d819bbae30882fb43525bec70bf03d8bcce8302eecf267",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-37/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-38/audio/storia.mp3": {
+      "bytes": 1212387,
+      "sha256": "157a8761eaebb767e4a2ede0e31fce118a7203779e4e88965c95a8de327aeac2",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-38/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-39/audio/storia.mp3": {
+      "bytes": 1180518,
+      "sha256": "025eeb647e2183e592539b4f81d0fb0cdeeebbd7a959a6e5eb9bffa8d5e02f67",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-39/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-40/audio/storia.mp3": {
+      "bytes": 1187309,
+      "sha256": "c77e3b6e093b1f62dc897c1f60a4c6705d5a32054a9a65750c64a292390de8f7",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-40/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-41/audio/storia.mp3": {
+      "bytes": 1108681,
+      "sha256": "c67079d10aa74d0e4dc7c45e408e1f7af236e996cca0a370c3b8efdb0164613c",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-41/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-42/audio/storia.mp3": {
+      "bytes": 1188615,
+      "sha256": "6c8cf7ba8fe2cef23d96f6dd1893bd1478ed6f9ad19694fbd8d67b3a5ebb0fa7",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-42/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-43/audio/storia.mp3": {
+      "bytes": 1218656,
+      "sha256": "2f87082d6820057f05a89a810b7715b2a094e437a6a55d14c8cfd11cf77cfd09",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-43/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-44/audio/storia.mp3": {
+      "bytes": 1209775,
+      "sha256": "3be6621b5694edc927c778a16a1212fef75d3105f1d6a6ea33527818977f5b32",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-44/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-45/audio/storia.mp3": {
+      "bytes": 1267505,
+      "sha256": "047a65e33835263800626a596e425a8eecb9a0a51fbf890981253509128fc776",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-45/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-46/audio/storia.mp3": {
+      "bytes": 1205856,
+      "sha256": "19c6d9407d37effa7a32668c5153c74029ec8dbebc888b1a4b77305ab0bbeea0",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-46/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-47/audio/storia.mp3": {
+      "bytes": 1263326,
+      "sha256": "ada9e7d7b0f59d5cc9ca11ad99b848b2ac860b50170fe8ee7528755863b6a3e1",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-47/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-48/audio/storia.mp3": {
+      "bytes": 1356844,
+      "sha256": "68fe399fc5c11091c359765e0078d122f2734f59ec38337515d3bc9026585496",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-48/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-49/audio/storia.mp3": {
+      "bytes": 1309040,
+      "sha256": "db5505b4a6fd9f4088c18b167ef2cd4ef2caeeb77a6ff07ec1b332bb1961b08a",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-49/audio/storia.mp3"
+    },
+    "/Languages/greek/il-ponte-delle-due-rive/modulo-50/audio/storia.mp3": {
+      "bytes": 1550934,
+      "sha256": "a98b0fee773e2cf5164b9054650b2065a7fc4b221d341dbd9414f15612a64e40",
+      "url": "/Languages-Media-Greek/v1/il-ponte-delle-due-rive/voice-r2/modulo-50/audio/storia.mp3"
+    }
+  },
+  "source": "original narrative, corrected role presets",
+  "version": "voice-r2"
+}
