@@ -1,0 +1,48 @@
+name: Import verified Voice R3
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-voice-r3.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'JDShimoda/Languages-Media-Greek' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - name: Verify and import new voice assets only
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 1eba79552ac3491b07085d6dad38cf084bd4fc50
+          curl -fL --retry 3 'https://github.com/JDShimoda/Languages/releases/download/voice-r3-20270102/Languages_Voices_R3_Release.zip' -o /tmp/release.zip
+          echo '6deb174207de7bb8b927be5e0946246f864dfd3ae686bc4d590cbb32c7932e7b  /tmp/release.zip' | sha256sum -c -
+          unzip -p /tmp/release.zip Languages_greek_Voices_R3.zip > /tmp/media.zip
+          echo '8237eab51c321db75c01a5799f2b37ee46886e6ebe0e1b1eee0e8586fb4a8ae8  /tmp/media.zip' | sha256sum -c -
+          python3 - <<'PY'
+          import json,hashlib,zipfile,re
+          from pathlib import Path
+          root=Path('v1/argento-di-atena');mf=root/'manifest-voice-r3.json'
+          assert not mf.exists()
+          with zipfile.ZipFile('/tmp/media.zip') as z:
+              assert z.testzip() is None
+              manifest=json.loads(z.read(str(mf)));rows=manifest['files'];assert len(rows)==6
+              names={str(mf)}
+              for r in rows.values():
+                  url=r['url'];assert url.startswith('/Languages-Media-Greek/'+str(root)+'/')
+                  p=Path(url.removeprefix('/Languages-Media-Greek/'));assert p.is_relative_to(root) and '..' not in p.parts
+                  assert re.fullmatch(r'modulo-[0-9]{2}/audio/storia-r3.mp3',p.relative_to(root).as_posix()) and not p.exists()
+                  data=z.read(str(p));assert len(data)==r['bytes'] and hashlib.sha256(data).hexdigest()==r['sha256']
+                  names.add(str(p));p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+              assert set(z.namelist())==names
+              mf.write_bytes(z.read(str(mf)))
+          print('6 verified new audio files')
+          PY
+          git add -- v1/argento-di-atena
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import Voice R3 assets, retain original audio'
+          git push origin HEAD:main
