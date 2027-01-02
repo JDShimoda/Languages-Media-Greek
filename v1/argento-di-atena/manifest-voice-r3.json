@@ -1,0 +1,36 @@
+{
+  "course": "greek/argento-di-atena",
+  "files": {
+    "/Languages/greek/argento-di-atena/modulo-03/audio/storia-r3.mp3": {
+      "bytes": 1554591,
+      "sha256": "48fc0dc449f0206c432bc3dbf0ae8e7edc0abe10493947ee8bc45af337827634",
+      "url": "/Languages-Media-Greek/v1/argento-di-atena/modulo-03/audio/storia-r3.mp3"
+    },
+    "/Languages/greek/argento-di-atena/modulo-15/audio/storia-r3.mp3": {
+      "bytes": 1562166,
+      "sha256": "2ebea87f5d73a1e44d66526fe035b7232eb062a487caa1584b2c041015fd1e70",
+      "url": "/Languages-Media-Greek/v1/argento-di-atena/modulo-15/audio/storia-r3.mp3"
+    },
+    "/Languages/greek/argento-di-atena/modulo-16/audio/storia-r3.mp3": {
+      "bytes": 1805366,
+      "sha256": "4c38792e189dcfc557265c263d80f6d54279a15e92a60f1f0c9c50b79759f3e0",
+      "url": "/Languages-Media-Greek/v1/argento-di-atena/modulo-16/audio/storia-r3.mp3"
+    },
+    "/Languages/greek/argento-di-atena/modulo-17/audio/storia-r3.mp3": {
+      "bytes": 1725171,
+      "sha256": "016663d84b2d8876df88ad28b20dae1983b680f3a8168b449939069086cb38e0",
+      "url": "/Languages-Media-Greek/v1/argento-di-atena/modulo-17/audio/storia-r3.mp3"
+    },
+    "/Languages/greek/argento-di-atena/modulo-19/audio/storia-r3.mp3": {
+      "bytes": 1857611,
+      "sha256": "ba1d39b4bbe8ab90202b325ccf47e20b85bc3d3a3f39a3d15febd65912ea744c",
+      "url": "/Languages-Media-Greek/v1/argento-di-atena/modulo-19/audio/storia-r3.mp3"
+    },
+    "/Languages/greek/argento-di-atena/modulo-20/audio/storia-r3.mp3": {
+      "bytes": 1777938,
+      "sha256": "b8c92a68b1221b1b9776467604f3a1f1883c6bea8817a328d24b99e1e671f5cf",
+      "url": "/Languages-Media-Greek/v1/argento-di-atena/modulo-20/audio/storia-r3.mp3"
+    }
+  },
+  "version": "voice-r3"
+}
